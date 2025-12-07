@@ -1,0 +1,33 @@
+🏃‍♂️ How to Run
+
+IMPORTANT: Services must be started in this specific order to avoid connection errors.
+
+Start Eureka Server
+
+Run EurekaServerApplication.java
+
+Wait until started (Visit http://localhost:8761 to verify).
+
+Start Email Service
+
+Run EmailServiceApplication.java
+
+Wait for it to register with Eureka.
+
+Start User Service
+
+Run UserServiceApplication.java
+
+This will create the database tables automatically.
+
+Start Admin Service
+
+Run AdminServiceApplication.java
+
+🧪 Application URLs
+
+User Portal: http://localhost:8081/login
+
+Admin Portal: http://localhost:8082/admin/login
+
+Eureka Dashboard: http://localhost:8761
